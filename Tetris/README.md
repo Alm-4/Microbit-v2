@@ -1,4 +1,4 @@
-# Assignment 2 Microbit v2 Tetris
+# Microbit v2 Tetris
 
 ## Building
 
