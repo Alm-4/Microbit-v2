@@ -1,7 +1,10 @@
-# Assignment 3 - Line Following Robot
+# Line Following Robot
 
 A line following microbit v2 Maqueen robot car implementation using the
 micro:bit CODAL libraries with extra light following capability 
+
+## Building and Running
+Follow the microbit v2 [build instructions](https://github.com/lancaster-university/microbit-v2-samples) listed under 'Building', using the Robot source files 
 
 ## Line following
 
